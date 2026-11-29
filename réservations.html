@@ -1,0 +1,310 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Réservation</title>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="Accueil.html" class="brand">
+      <img src="img/logo_2.png" alt="Vistagram" class="logo">
+    </a>
+
+    <nav class="main-nav">
+      <a href="Accueil.html" class="nav-link">Accueil</a>
+      <a href="destinations.html" class="nav-link">Destinations</a>
+      <a href="carte-continents.html" class="nav-link">Explorer une ville</a>
+      <a href="réservations.html" class="nav-link">Réservation</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="inspiration.html" class="nav-link">Inspirations</a>
+      <a href="offre.html" class="nav-link">Offres</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search" action="#" method="get" role="search">
+        <input type="search" name="q" placeholder="Rechercher...">
+      </form>
+
+      <a href="favoris.html" class="icon-btn" aria-label="Favoris">
+        <img src="img/Favoris.png" alt="" class="icone">
+      </a>
+
+      <a href="espace_utilisateur.html" class="icon-btn">
+        <img src="img/icone_utilisateur_2.png" alt="" class="icone">
+      </a>
+    </div>
+  </div>
+</header>
+
+
+    <!-- MAIN -->
+    <main class="reservation">
+	
+	<div class="image_fond">
+        <section class="type-reservation">
+		
+            <h1>Choisissez votre type de réservation </h1>
+			
+			<input type="radio" name="popup" id="none" checked>
+			<input type="radio" name="popup" id="vol">
+			<input type="radio" name="popup" id="hotel">
+			<input type="radio" name="popup" id="activites">
+			<input type="radio" name="popup" id="pack">
+			
+            <div class="options">
+                <label for="vol" class="option">VOL</label>
+                <label for="hotel" class="option">HÔTEL</label>
+                <label for="activites" class="option">ACTIVITÉS</label>
+                <label for="pack" class="option">VOL + HÔTEL</label>
+            </div>
+			
+			
+			<!-- POPUPS -->
+			<div class="overlay">
+
+				<div class="popup vol">
+					<div class="main-form">
+					<h1>Réserver un vol</h1>
+					
+						<form class="search-form" method="GET" action="#">
+							
+							<div class="form-group">
+								<label for="depart-vol">Ville de départ</label>
+								<input type="text" id="depart-vol" name="departVol" placeholder="De ..." required>
+							</div>
+						
+							<div class="form-group">
+								<label for="destination-vol">Destination</label>
+								<input type="text" id="destination-vol" name="destinationVol" placeholder="À ..." required>
+							</div>
+							
+							<div class="form-group">
+								<label for="date-depart-vol">Date de départ</label>
+								<input type="date" id="date-depart-vol" name="dateDepartVol" required>
+							</div>
+
+							<div class="form-group">
+								<label for="date-retour-vol">Date de retour</label>
+								<input type="date" id="date-retour-vol" name="dateRetourVol" required>
+							</div>
+
+							<div class="form-group">
+								<label for="adults-vol">Adultes</label>
+								<input type="number" id="adults-vol" name="adultsVol" min="1" value="1">
+							</div>
+
+							<div class="form-group">
+								<label for="enfants-vol">Enfants</label>
+								<input type="number" id="enfants-vol" name="enfantsVol" min="0" value="0">
+							</div>
+							
+							<button type="submit" class="submit-btn">Rechercher</button>
+						
+						</form>
+
+					<label for="none" class="close">Fermer</label>
+					
+					</div>
+				</div>
+
+				<div class="popup hotel">
+					<div class="main-form">
+					<h1>Réserver un hôtel</h1>
+					
+						<form class="search-form" method="GET" action="#">
+						
+							<div class="form-group">
+								<label for="destination-hotel">Destination</label>
+								<input type="text" id="destination-hotel" name="destinationHotel" placeholder="À ..." required>
+							</div>
+							
+							<div class="form-group">
+								<label for="date-depart-hotel">Date de début</label>
+								<input type="date" id="date-depart-hotel" name="dateDepartHotel" required>
+							</div>
+
+							<div class="form-group">
+								<label for="date-fin-hotel">Date de fin</label>
+								<input type="date" id="date-fin-hotel" name="dateRetourHotel" required>
+							</div>
+							
+							<div class="form-group">
+								<label for="chambre-hotel">Chambres</label>
+								<input type="number" id="chambre-hotel" name="chambreHotel" min="1" value="1">
+							</div>
+
+							<div class="form-group">
+								<label for="adults-hotel">Adultes</label>
+								<input type="number" id="adults-hotel" name="adultsHotel" min="1" value="1">
+							</div>
+
+							<div class="form-group">
+								<label for="enfants-hotel">Enfants</label>
+								<input type="number" id="enfants-hotel" name="enfantsHotel" min="0" value="0">
+							</div>
+							
+							<button type="submit" class="submit-btn">Rechercher</button>
+						
+						</form>
+
+					<label for="none" class="close">Fermer</label>
+					
+					</div>
+				</div>
+
+				<div class="popup activites">
+					<div class="main-form">
+					
+					<h1>Réservation activités</h1>
+				
+					<form class="search-form" method="GET" action="#">
+
+						<div class="form-group">
+							<label for="destination-activités">Destination</label>
+							<input type="text" id="destination-activités" name="destinationActivités" placeholder="À ..." required>
+						</div>
+
+						<div class="form-group">
+							<label for="dates-debut-activités" >Date de début</label>
+							<input type="date" id="dates-debut-activités" name="datesDebutActivités" required>
+							
+							<label for="dates-fin-activités" >Date de fin</label>
+							<input type="date" id="dates-fin-activités" name="dateFinActvités" required>
+						</div>
+					
+						<button type="submit" class="submit-btn">Rechercher</button>
+				
+					</form>
+					<label for="none" class="close">Fermer</label>
+				
+					</div>
+				</div>
+
+				<div class="popup pack">
+					<div class="main-form">
+					<h1>Réservation Vol + Hôtel</h1>
+
+						<form class="search-form" method="GET" action="#">
+
+						  <div class="form-group">
+							<label for="origine-pack">Ville de départ</label>
+							<input type="text" id="origine-pack" name="originePack" placeholder="De ..." required>
+						  </div>
+
+						  <div class="form-group">
+							<label for="destination-pack">Destination</label>
+							<input type="text" id="destination-pack" name="destinationPack" placeholder="À ..." required>
+						  </div>
+
+						  <div class="form-group">
+							<label for="date-depart-pack">Date de départ</label>
+							<input type="date" id="date-depart-pack" name="dateDepartPack" required>
+						  </div>
+
+						  <div class="form-group">
+							<label for="date-retour-pack">Date de retour</label>
+							<input type="date" id="date-retour-pack" name="dateRetourPack" required>
+						  </div>
+
+						  <div class="form-group">
+							<label for="adults-pack">Adultes</label>
+							<input type="number" id="adults-pack" name="adultsPack" min="1" value="1">
+						  </div>
+
+						  <div class="form-group">
+							<label for="enfants-pack">Enfants</label>
+							<input type="number" id="enfants-pack" name="enfantsPack" min="0" value="0">
+						  </div>
+
+						  <button type="submit" class="submit-btn">Rechercher</button>
+
+						</form>
+
+						<label for="none" class="close">Fermer</label>
+					</div>
+				</div>
+				
+			</div>
+			
+        </section>
+        </div>
+
+
+        <div class="acces-espace">
+		<a href="espace_utilisateur.html" class="espace-btn">Accéder à mon espace</a>
+        </div>
+		
+    </main>
+
+
+<footer class="site-footer">
+	<div class="footer-top">
+    <div class="footer-col">
+      <h3>VISTAGRAM</h3>
+      <p>Planifie ton voyage facilement : vols, hôtels, activités et packs.</p>
+      <div class="social">
+        <a href="#" >Instagram</a>
+        <a href="#" >TikTok</a>
+        <a href="#" >YouTube</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Explorer</h3>
+      <a href="#">Destinations</a>
+      <a href="offre.html">Offres</a>
+      <a href="inspiration.html">Inspirations</a>
+      <a href="blog.html">Blog</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Aide</h3>
+      <a href="contacts.html" class="color">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#" class="color">Conditions générales</a>
+      <a href="politiques.html" class="color">Politique de confidentialité</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>Reçois nos meilleures offres 1 fois par semaine.</p>
+      <form class="newsletter" action="#" method="post">
+        <input type="email" name="email" placeholder="Ton email" required>
+        <button type="submit">S’inscrire</button>
+      </form>
+      <small>En t’inscrivant, tu acceptes notre politique de confidentialité.</small>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    <div class="payments">
+      <span>Paiement sécurisé :</span>
+      <span class="badge">VISA</span>
+      <span class="badge">Mastercard</span>
+      <span class="badge">PayPal</span>
+    </div>
+    <div class="apps">
+      <span>Nos applis :</span>
+      <span class="badge">App Store</span>
+      <span class="badge">Google Play</span>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 VISTAGRAM — Tous droits réservés.</p>
+    <div class="legal-links">
+      <a href="#">Mentions légales</a>
+      <a href="politiques.html" class="color">Confidentialité</a>
+      <a href="#">Cookies</a>
+      <a href="#">Plan du site</a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>

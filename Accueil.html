@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" media="all">
+    <title>VISTAGRAM - Accueil</title>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="Accueil.html" class="brand">
+      <img src="img/logo_2.png" alt="Vistagram" class="logo">
+    </a>
+
+    <nav class="main-nav">
+      <a href="Accueil.html" class="nav-link active">Accueil</a>
+      <a href="destinations.html" class="nav-link">Destinations</a>
+      <a href="carte-continents.html" class="nav-link">Explorer une ville</a>
+      <a href="réservations.html" class="nav-link">Réservation</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="inspiration.html" class="nav-link">Inspirations</a>
+      <a href="offre.html" class="nav-link">Offres</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search" action="#" method="get" role="search">
+        <input type="search" name="q" placeholder="Rechercher...">
+      </form>
+
+      <a href="favoris.html" class="icon-btn" aria-label="Favoris">
+        <img src="img/Favoris.png" alt="" class="icone">
+      </a>
+
+      <a href="espace_utilisateur.html" class="icon-btn">
+        <img src="img/icone_utilisateur_2.png" alt="" class="icone">
+      </a>
+    </div>
+  </div>
+</header>
+   <main class="home">
+
+ 
+    <section class="home-hero">
+      <div class="home-hero-bg" ></div>
+
+      <div class="home-hero-content">
+        <p class="home-kicker">Voyages • Hôtels • Activités • Packs</p>
+        <h1 class="home-title">Voyage avec style. Réserve en 3 clics.</h1>
+        <p class="home-subtitle">
+          Des destinations sélectionnées, des offres claires, une expérience premium — sans stress.
+        </p>
+
+        <div class="home-hero-actions">
+          <a class="btn-primary" href="réservations.html">Réserver maintenant</a>
+          <a class="btn-ghost" href="inspiration.html">Voir les inspirations</a>
+        </div>
+
+        <div class="home-searchbar" role="search" aria-label="Recherche rapide">
+          <div class="hs-field">
+            <label for="hs-destination">Destination</label>
+            <input id="hs-destination" type="text" placeholder="Ex : Paris, Marrakech, Rome">
+          </div>
+          <div class="hs-field">
+            <label for="hs-date">Dates</label>
+            <input id="hs-date" type="text" placeholder="Ex : 12/02 → 16/02">
+          </div>
+          <div class="hs-field">
+            <label for="hs-type">Type</label>
+            <select id="hs-type">
+              <option>Vol</option>
+              <option>Hôtel</option>
+              <option>Activités</option>
+              <option>Pack</option>
+            </select>
+          </div>
+          <a class="hs-submit" href="réservations.html">Rechercher</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="home-strip" >
+      <div class="strip-item">
+        <span class="strip-title">Sélection premium</span>
+        <span class="strip-text">Destinations & hôtels triés.</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-title">Paiement sécurisé</span>
+        <span class="strip-text">Cartes & PayPal.</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-title">Support</span>
+        <span class="strip-text">Réponse rapide.</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-title">Offres</span>
+        <span class="strip-text">Des prix clairs.</span>
+      </div>
+    </section>
+
+
+    <section class="home-editorial">
+      <div class="editorial-text">
+        <p class="home-kicker">L’expérience Vistagram</p>
+        <h2 class="home-h2">Une page. Tout ton voyage.</h2>
+        <p class="home-p">
+          Compare, choisis et réserve : vols, hôtels, activités et packs — au même endroit.
+          Un design minimal, une navigation simple, et un rendu “haut de gamme”.
+        </p>
+        <div class="editorial-actions">
+          <a class="btn-secondary" href="offre.html">Voir les offres</a>
+          <a class="text-link" href="blog.html">Lire le blog →</a>
+        </div>
+      </div>
+
+      <div class="editorial-card">
+        <div class="editorial-img" ></div>
+        <div class="editorial-meta">
+          <span class="tag">Tendance</span>
+          <span class="meta">Top city-breaks • 2026</span>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="home-grid">
+      <div class="home-section-head">
+        <h2 class="home-h2">Destinations en vedette</h2>
+        <a class="text-link" href="#">Tout voir →</a>
+      </div>
+
+      <div class="cards-grid">
+        <a class="city-card" href="#">
+          <div class="city-media city-1"></div>
+          <div class="city-body">
+            <h3>Paris</h3>
+            <p>Week-end chic & culturel.</p>
+            <span class="chip">à partir de 149€</span>
+          </div>
+        </a>
+
+        <a class="city-card" href="#">
+          <div class="city-media city-2"></div>
+          <div class="city-body">
+            <h3>Marrakech</h3>
+            <p>Riad, soleil, détente.</p>
+            <span class="chip">à partir de 229€</span>
+          </div>
+        </a>
+
+        <a class="city-card" href="#">
+          <div class="city-media city-3"></div>
+          <div class="city-body">
+            <h3>Rome</h3>
+            <p>Food & dolce vita.</p>
+            <span class="chip">à partir de 189€</span>
+          </div>
+        </a>
+
+        <a class="city-card" href="#">
+          <div class="city-media city-4"></div>
+          <div class="city-body">
+            <h3>Barcelone</h3>
+            <p>Mer, architecture, vibes.</p>
+            <span class="chip">à partir de 169€</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+   
+    <section class="home-collections">
+      <div class="collection collection-a">
+        <div class="collection-content">
+          <p class="home-kicker">Collection</p>
+          <h2 class="home-h2">Escapades “Luxe & Calme”</h2>
+          <p class="home-p">Des hôtels élégants et des expériences simples, mais marquantes.</p>
+          <a class="btn-primary" href="offre.html">Découvrir</a>
+        </div>
+      </div>
+
+      <div class="collection collection-b">
+        <div class="collection-content">
+          <p class="home-kicker">Pour toi</p>
+          <h2 class="home-h2">Packs tout compris</h2>
+          <p class="home-p">Vol + hôtel + activités. Tu choisis, on assemble.</p>
+          <a class="btn-ghost" href="réservations.html">Composer un pack</a>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="home-newsletter">
+      <div class="nl-box">
+        <h2 class="home-h2">Des offres premium, une fois par semaine.</h2>
+        <p class="home-p">Zéro spam. Juste les meilleures destinations.</p>
+        <form class="nl-form" action="#" method="post">
+          <input type="email" name="email" placeholder="Ton email" required>
+          <button type="submit">S’inscrire</button>
+        </form>
+        <small>En t’inscrivant, tu acceptes notre politique de confidentialité.</small>
+      </div>
+    </section>
+
+  </main>
+
+<footer class="site-footer">
+	<div class="footer-top">
+    <div class="footer-col">
+      <h3>VISTAGRAM</h3>
+      <p>Planifie ton voyage facilement : vols, hôtels, activités et packs.</p>
+      <div class="social">
+        <a href="#" >Instagram</a>
+        <a href="#" >TikTok</a>
+        <a href="#" >YouTube</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Explorer</h3>
+      <a href="#">Destinations</a>
+      <a href="offre.html">Offres</a>
+      <a href="inspiration.html">Inspirations</a>
+      <a href="blog.html">Blog</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Aide</h3>
+      <a href="contacts.html" class="color">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#" class="color">Conditions générales</a>
+      <a href="politiques.html" class="color">Politique de confidentialité</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>Reçois nos meilleures offres 1 fois par semaine.</p>
+      <form class="newsletter" action="#" method="post">
+        <input type="email" name="email" placeholder="Ton email" required>
+        <button type="submit">S’inscrire</button>
+      </form>
+      <small>En t’inscrivant, tu acceptes notre politique de confidentialité.</small>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    <div class="payments">
+      <span>Paiement sécurisé :</span>
+      <span class="badge">VISA</span>
+      <span class="badge">Mastercard</span>
+      <span class="badge">PayPal</span>
+    </div>
+    <div class="apps">
+      <span>Nos applis :</span>
+      <span class="badge">App Store</span>
+      <span class="badge">Google Play</span>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 VISTAGRAM — Tous droits réservés.</p>
+    <div class="legal-links">
+      <a href="#">Mentions légales</a>
+      <a href="politiques.html" class="color">Confidentialité</a>
+      <a href="#">Cookies</a>
+      <a href="#">Plan du site</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

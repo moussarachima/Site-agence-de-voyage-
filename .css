@@ -1,0 +1,1020 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE PAGE */
+html, body {
+    min-height: 100vh;
+}
+
+body {
+    font-family: Helvetica, Arial,sans-serif;
+    background-color: #ffffff;
+    color: #000b3d;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+    padding: 60px 40px;
+	max-width: 1100px;
+	margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+
+.site-header {
+    background-color: #ffffff;
+}
+
+/* NAVIGATION SECONDAIRE */
+.nav_sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 40px;
+}
+
+.logo {
+    height: 70px;
+}
+
+.nav_sec_d {
+    display: flex;
+}
+
+.icone {
+    height: 40px;
+    padding: 5px;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.icone:hover {
+    transform: scale(1.1);
+}
+
+/* NAVIGATION PRINCIPALE */
+.nav_prin {
+    background: linear-gradient(1deg, #38b6ff, #09289f, #cf3383, #ed6047, #fcb255);
+    padding: 8px 0;
+}
+
+.nav_prin ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+	flex-wrap: wrap;
+	max-width: 1100px;
+    margin: 0 auto;
+}
+
+.nav_prin li {
+    border-right: 2px solid white;
+}
+
+.nav_prin li:last-child {
+    border-right: none;
+}
+
+.nav_prin a {
+    display: block;
+    padding: 8px 16px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+	font-weight: bold;
+	min-height: 44px; 
+}
+
+.nav_prin a:hover {
+    background-color: #222;
+}
+
+/* ================= MAIN-RESERVATION ================= */
+
+main.reservation {
+  flex-grow: 1;
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.type-reservation {
+	color: #000b3d;
+	background: #f9f9f9;
+	padding: 40px;
+	border-radius: 20px;
+	margin-top: 20px;
+	box-shadow: 0px 10px 30px rgba(0, 11, 61,0.5);
+}
+
+.type-reservation h1 {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.acces-espace {
+	text-align: center;
+	margin-top: 60px;
+	
+}
+
+
+/* OPTIONS RESERVATIONS*/
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px ;
+}
+
+.option{
+	text-decoration: none;
+	color: #333; 
+	padding: 15px 30px;
+	border-radius: 40px;
+	border: 2px solid #38b6ff;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: bold;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.option:hover {
+  background: #38b6ff;
+  color: white;
+  transform: scale(1.05);
+}
+
+
+/* === POPUPS ==== */
+
+/* cacher les radios */
+input[type="radio"] {
+    display: none;
+}
+
+/* overlay */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+	
+	overflow-y: auto;
+	padding: 40px 0;
+}
+
+/* popup */
+.popup {
+	display: none;
+    background: white;
+    width: 90%;
+	max-width: 600px;
+	padding: 30px;
+	margin: 120px auto;
+	border-radius: 20px;
+	box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* FORMULAIRE */
+.main-form {
+  width: 100%;
+}
+
+.main-form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.search-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.search-form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* BOUTONS  */
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(190deg, #09289f, #cf3383, #ed6047);
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+.espace-btn {
+	text-decoration: none;
+	color: black;
+	padding: 20px;
+	width: 0 auto;
+	border: 2px solid #000000;
+	border-radius: 10px;
+	font-size: 1em;
+	font-weight: bold;
+	transition: background-color 0.3s ease, color 0.3s ease;
+	margin: 20px; 
+}
+
+.espace-btn:hover {
+	color: white;
+	border: white;
+	background: linear-gradient(190deg, #09289f, #cf3383, #ed6047);
+}
+
+/* ouverture overlay réservation*/
+#vol:checked ~ .overlay { display: block; overflow-y: auto;}
+#hotel:checked ~ .overlay { display: block; overflow-y: auto;}
+#activites:checked ~ .overlay { display: block; overflow-y: auto;}
+#pack:checked ~ .overlay { display: block; overflow-y: auto;}
+
+/* popup spécifique */
+#vol:checked ~ .overlay .vol { display: block; }
+#hotel:checked ~ .overlay .hotel { display: block; }
+#activites:checked ~ .overlay .activites { display: block; }
+#pack:checked ~ .overlay .pack { display: block; }
+
+/* ouverture overlay utilisateur*/
+#info-persos:checked ~ .overlay { display: block; overflow-y: auto;}
+#historiques:checked ~ .overlay { display: block; overflow-y: auto;}
+#favoris:checked ~ .overlay { display: block; overflow-y: auto;}
+
+/* popup spécifique */
+#info-persos:checked ~ .overlay .popup-infos{ display: block;}
+#historiques:checked ~ .overlay .popup-historiques{ display: block;}
+#favoris:checked ~ .overlay .popup-favoris{ display: block;}
+
+/* fermer */
+.close {
+    display: inline-block;
+    margin-top: 10px;
+    color: #007bff;
+    cursor: pointer;
+}
+
+
+
+/* ================= MAIN-ESPACE_UTILISATEUR ================= */
+
+main.utilisateur {
+  flex-grow: 1;
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px; 
+}
+
+.user {
+  background: #ffffff;
+  padding: 50px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 11, 61,0.5);
+}
+
+.user h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* OPTIONS utilisateur*/
+.options_user {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px ;
+}
+
+.option_user{
+	color: #000b3d;
+	text-decoration: none;
+	width: 60%;
+	padding: 14px 22px;
+	border-radius: 5px;
+	border: 2px solid #09289f;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: bold;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.option_user:hover {
+  background: #09289f;
+  color: white;
+  transform: scale(1.05);
+}
+
+.info-persos{
+	text-align: center;
+	margin-top: 60px;
+	text-decoration: none;
+}
+
+.info-persos-btn{
+	list-style-type: none;
+	text-decoration: none;
+}
+
+.informations_user {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* === POP-UPS-UTILISATEUR === */
+.popup-infos{
+  display: none;
+  background: white;
+  padding: 35px;
+  margin: 120px auto;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 15px;
+}
+
+.popup-historiques{
+  display: none;
+  background: white;
+  padding: 35px;
+  margin: 120px auto;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 15px;
+}
+
+.overlay h2 {
+	margin-bottom: 25px;
+	text-align: center;
+}
+
+.overlay p {
+	margin-bottom: 10px;
+}
+
+.recap {
+  padding: 40px;
+  color: #000b3d;
+}
+
+.recap h2 {
+	text-align: center;
+  margin-bottom: 25px;
+}
+
+.a-venir > .reservation-card{
+	color: #000b3d;
+	box-shadow: 0 10px 30px rgba(138, 68, 183,0.5);
+}
+
+.passée > .reservation-card{
+	color: #333;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Carte réservation */
+.reservation-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px; 
+  margin-top: 20px;
+  box-shadow: 0 10px 30px rgba(207, 51, 131,0.4);
+}
+
+.reservation-card h3 {
+  margin-bottom: 10px;
+}
+
+.reservation-card p {
+  margin: 5px 0;
+}
+
+/* Boutons */
+.reservation-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 50px;
+}
+
+.btn {
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: #6c757d;
+}
+
+.btn-danger {
+  background: #000000;
+}
+
+#confirm-logout {
+  display: none;
+}
+
+.confirm-logout {
+  display: none;
+  margin: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.confirm-logout p {
+	text-align: center;
+	margin-bottom: 25px;
+}
+
+#confirm-logout:checked ~ .confirm-logout {
+  display: block;
+}
+
+.user_btn{
+	text-align: center;
+	margin: 50px;
+}
+
+.gestion-btn {
+	display: inline-block;
+	text-decoration: none;
+	color: white;
+	text-align: center;
+	padding: 15px;
+	width: 0 auto;
+	border: 2px solid #8a44b7;
+	background: #8a44b7;
+	border-radius: 10px;
+	font-size: 1em;
+	font-weight: bold;
+	cursor: pointer;
+	transition: all 0.3s ease; 
+}
+
+.gestion-btn:hover {
+	transform: scale(1.1);
+	opacity: 0.9;
+}
+
+.btn-logout{
+	color: white;
+	background: #ed6047;
+	font-size: 1em;
+	font-weight: bold;
+	padding: 13px;
+	border-radius: 10px;
+	cursor: pointer;
+}
+
+.btn-logout:hover{
+	opacity: 0.9;
+}
+
+/* ================= MAIN-GESTION-RESERVATION ================= */
+main.gestion_res{
+	flex-grow: 1;
+	padding: 60px 40px;
+	max-width: 1100px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+}
+.liste_res{
+	
+}
+
+.liste_res > .reservation-card{
+	margin-top: 20px;
+}
+
+.liste_res > .reservation-actions{
+
+}
+
+.btn_details {
+  padding: 10px 15px;
+  background: #09289f;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn_details:hover {
+  opacity: 0.9;
+}
+
+/* === POP-UPS-GESTION_RESERVATION === */
+
+/* popups */
+.popup-details,
+.popup-modifier {
+    display: none;
+    background: white;
+    padding: 35px;
+    margin: 120px auto;
+    width: 90%;
+    max-width: 450px;
+
+    overflow-y: auto;
+    border-radius: 15px;
+}
+
+/* ouvrir overlay */
+input[id$="-details"]:checked ~ .overlay,
+input[id$="-modifier"]:checked ~ .overlay {
+    display: block;
+}
+
+/* popup spécifique */
+input[id$="-details"]:checked ~ .overlay .popup-details {
+    display: block;
+}
+
+input[id$="-modifier"]:checked ~ .overlay .popup-modifier {
+    display: block;
+}
+
+
+.close_details {
+	margin-top: 20px;
+	cursor: pointer;
+	padding: 10px 15px;
+	background: #797D85;
+	color: white;
+	text-decoration: none;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+.close_details:hover{
+	opacity: 0.9;
+}
+
+.modif_details{
+	margin-top: 20px;
+	padding: 10px 15px;
+	background: #cf3383;
+	color: white;
+	text-decoration: none;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 14px;
+	font-size: 14px;
+}
+
+.modif_details:hover{
+	opacity: 0.9;
+}
+
+.popup-details em{
+	color: grey;
+}
+
+/* ===== FORMULAIRE MODIFICATION ===== */
+
+.modif-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-group-modif {
+	flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group-modif label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #000b3d;
+}
+
+.form-group-modif input,
+.form-group-modif select {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+	width: 100%;
+}
+
+/* focus UX */
+.form-group-modif input:focus,
+.form-group-modif select:focus {
+    outline: none;
+    border-color: #09289f;
+    box-shadow: 0 0 0 3px rgba(9,40,159,0.2);
+}
+
+/* boutons */
+.popup-modifier .reservation-actions {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.popup-modifier .btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+}
+
+/* ===== SECTION INSPIRATION ===== */
+
+.inspiration-section {
+    margin-top: 80px;
+    padding: 60px 40px;
+	background: rgba(0, 11, 61,0.15);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.inspiration-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.inspiration-text {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.inspiration-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 5fr));
+    gap: 30px;
+}
+
+.inspiration-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #000b3d;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inspiration-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.inspiration-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.inspiration-card h3 {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.inspiration-card p {
+    margin: 0 15px 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.inspiration-lien {
+    margin-top: 40px;
+}
+
+/* ================= MAIN-FAVORIS ===================== */
+
+/* MAIN */
+.favoris {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.favoris h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.favoris-intro {
+    color: #555;
+    margin-bottom: 50px;
+}
+
+/* GRID */
+.favoris-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.favori-card {
+    background: #fff4f7;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.favori-card:hover {
+    transform: translateY(-8px);
+}
+
+.favori-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.favori-content {
+    padding: 20px;
+}
+
+.favori-content h3 {
+    margin-bottom: 10px;
+}
+
+.favori-content p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ACTIONS */
+.favori-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.site-footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.site-footer p {
+    font-size: 14px;
+}
+
+.site-footer p a {
+    text-decoration: none;
+    background: linear-gradient(90deg, #38b6ff, #cf3383, #ed6047);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.site-footer p a:hover {
+    filter: brightness(1.5);
+}
+
+/* ================= MAIN-BLOG ================= */
+
+.blog h1 {
+    text-align: center;
+    margin-bottom: 50px;
+	margin-top: 80px; 
+    font-size: 28px;
+	
+}
+
+.articles {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+	text-align: justify;
+}
+
+article {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+article img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+article h2 {
+    font-size: 20px;
+    margin: 15px;
+	color: #09289f;
+}
+
+article h4 {
+    font-size: 14px;
+    margin: 0 15px;
+    color: #cf3383;
+	text-align: center;
+}
+
+
+article p {
+    font-size: 14px;
+    padding: 15px;
+    line-height: 1.5;
+}
+
+
+section:last-of-type {
+    margin-top: 60px;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+/* ===== DESKTOP LARGE ===== */
+@media (min-width: 1201px) {
+  
+}
+
+/* *************** RESPONSIVE ORDINATEUR PORTABLE**************** */
+@media (min-width: 993px) and (max-width: 1200px) {
+
+    /* HEADER */
+    .nav_sec {
+        padding: 8px 24px;
+    }
+
+    .logo {
+        height: 60px;
+    }
+
+    .icone {
+        height: 36px;
+    }
+
+    /* NAVIGATION PRINCIPALE */
+    .nav_prin {
+        padding: 6px 0;
+    }
+
+    .nav_prin a {
+        font-size: 15px;
+        padding: 8px 14px;
+    }
+
+    /* MAIN */
+    main {
+        padding: 40px 30px;
+    }
+
+    .options {
+        gap: 30px;
+    }
+}
+
+/* *************** RESPONSIVE TABLETTE **************** */
+@media (min-width: 769px) and (max-width: 992px) {
+
+    .nav_prin a {
+        font-size: 16px;
+        padding: 10px 14px;
+    }
+
+    main {
+        padding: 40px 20px;
+    }
+}
+
+/* *************** RESPONSIVE SMARTPHONE **************** */
+@media (max-width: 768px) {
+    
+    /* HEADER */
+    .nav_sec {
+        padding: 8px 16px;
+    }
+
+    .logo {
+        height: 50px;
+    }
+
+    .icone {
+        height: 32px;
+        margin: 0 4px;
+    }
+
+    /* NAV PRINCIPALE */
+    .nav_prin ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav_prin li {
+        border-right: none;
+    }
+
+    .nav_prin a {
+        font-size: 15px;
+        padding: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* MAIN */
+    main {
+        padding: 30px 15px;
+    }
+
+    .options {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .option {
+        width: 100%;
+        text-align: center;
+    }
+
+    .popup {
+        margin: 60px auto;
+        padding: 20px;
+    }
+	
+	.informations_user{
+		display: flex;
+	}
+	
+	.form-row {
+        flex-direction: column;
+    }
+}

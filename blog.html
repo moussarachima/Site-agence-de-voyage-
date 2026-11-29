@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title> Blog </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ <header class="site-header">
+  <div class="header-inner">
+    <a href="Accueil.html" class="brand">
+      <img src="img/logo_2.png" alt="Vistagram" class="logo">
+    </a>
+
+    <nav class="main-nav">
+      <a href="Accueil.html" class="nav-link">Accueil</a>
+      <a href="destinations.html" class="nav-link">Destinations</a>
+      <a href="carte-continents.html" class="nav-link">Explorer une ville</a>
+      <a href="réservations.html" class="nav-link">Réservation</a>
+      <a href="blog.html" class="nav-link active">Blog</a>
+      <a href="inspiration.html" class="nav-link">Inspirations</a>
+      <a href="offre.html" class="nav-link">Offres</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search" action="#" method="get" role="search">
+        <input type="search" name="q" placeholder="Rechercher...">
+      </form>
+
+      <a href="favoris.html" class="icon-btn" aria-label="Favoris">
+        <img src="img/Favoris.png" alt="" class="icone">
+      </a>
+
+      <a href="espace_utilisateur.html" class="icon-btn">
+        <img src="img/icone_utilisateur_2.png" alt="" class="icone">
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="blog-page">
+
+    <section class="blog-hero">
+      <div class="blog-hero-bg" ></div>
+      <div class="blog-hero-content">
+        <p class="blog-kicker">Carnets de voyage • Avis • Bons plans</p>
+        <h1>Le blog VISTAGRAM</h1>
+        <p class="blog-sub">
+          Des critiques honnêtes, comme si un voyageur te racontait son séjour : ce qui vaut le coup, ce qui surprend,
+          et les petits détails qui changent tout.
+        </p>
+      </div>
+    </section>
+
+   
+    <section class="blog-toolbar" >
+      <div class="toolbar-inner">
+        <div class="chips">
+          <a class="chip active" href="#">À la une</a>
+          <a class="chip" href="#">City-break</a>
+          <a class="chip" href="#">Soleil</a>
+          <a class="chip" href="#">Nature</a>
+          <a class="chip" href="#">Gastronomie</a>
+        </div>
+        <a class="toolbar-cta" href="réservations.html">Réserver un voyage</a>
+      </div>
+    </section>
+
+    
+    <section class="blog-grid">
+
+     
+      <article class="post-card">
+        <div class="post-media post-1" role="img" aria-label="Paris"></div>
+        <div class="post-body">
+          <div class="post-top">
+            <span class="post-tag">City-break</span>
+            <span class="post-meta">Paris • 2 jours</span>
+          </div>
+          <h2>Paris : le chic… sans se ruiner (si tu sais où aller)</h2>
+          <p class="post-excerpt">
+            J’avais peur du “trop touristique”. Finalement, le vrai luxe c’est de marcher tôt le matin,
+            café à la main, quand la ville est encore calme. Astuce : vise les musées en fin de journée,
+            et garde ton budget pour un dîner simple mais parfait.
+          </p>
+          <ul class="post-bullets">
+            <li> Ambiance : élégante, vivante</li>
+            <li> Coup de cœur : coucher de soleil sur la Seine</li>
+            <li> Conseil : réserve à l’avance les spots populaires</li>
+          </ul>
+          <div class="post-footer">
+            <span class="rating">★ 4.7 / 5</span>
+            <a class="read-more" href="réservations.html">Voir des offres →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ARTICLE 2 -->
+      <article class="post-card">
+        <div class="post-media post-2" role="img" aria-label="Marrakech"></div>
+        <div class="post-body">
+          <div class="post-top">
+            <span class="post-tag">Soleil</span>
+            <span class="post-meta">Marrakech • 4 jours</span>
+          </div>
+          <h2>Marrakech : une claque de couleurs (et de calme dans un riad)</h2>
+          <p class="post-excerpt">
+            Dehors, ça bouge, ça négocie, ça sent les épices. Dedans, dans un riad, c’est le silence.
+            Le contraste est fou. Le meilleur moment ? Le soir, quand l’air devient doux et que la ville ralentit.
+          </p>
+          <ul class="post-bullets">
+            <li>Ambiance : intense puis reposante</li>
+            <li> Coup de cœur : hammam + thé à la menthe</li>
+            <li> Conseil : privilégie un riad au cœur de la médina</li>
+          </ul>
+          <div class="post-footer">
+            <span class="rating">★ 4.8 / 5</span>
+            <a class="read-more" href="réservations.html">Voir des offres →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ARTICLE 3 -->
+      <article class="post-card">
+        <div class="post-media post-3" role="img" aria-label="Rome"></div>
+        <div class="post-body">
+          <div class="post-top">
+            <span class="post-tag">Gastronomie</span>
+            <span class="post-meta">Rome • 3 jours</span>
+          </div>
+          <h2>Rome : la ville où tu manges “simple” mais incroyable</h2>
+          <p class="post-excerpt">
+            Ici, ce n’est pas le “bling-bling”. C’est le goût. J’ai mangé la meilleure pâte de ma vie dans un petit
+            resto sans prétention. Et oui, il y a du monde partout… mais certains quartiers respirent encore.
+          </p>
+          <ul class="post-bullets">
+            <li> Ambiance : historique et chaleureuse</li>
+            <li> Coup de cœur : Trastevere le soir</li>
+            <li> Conseil : évite les restos collés aux monuments</li>
+          </ul>
+          <div class="post-footer">
+            <span class="rating">★ 4.6 / 5</span>
+            <a class="read-more" href="réservations.html">Voir des offres →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ARTICLE 4 -->
+      <article class="post-card">
+        <div class="post-media post-4" role="img" aria-label="Barcelone"></div>
+        <div class="post-body">
+          <div class="post-top">
+            <span class="post-tag">Weekend</span>
+            <span class="post-meta">Barcelone • 2 jours</span>
+          </div>
+          <h2>Barcelone : mer + architecture (et une énergie constante)</h2>
+          <p class="post-excerpt">
+            C’est une ville qui donne la pêche. Tu peux faire plage, street-food, puis finir sur un rooftop.
+            Le mieux : te lever tôt pour les visites, et garder l’après-midi pour la mer.
+          </p>
+          <ul class="post-bullets">
+            <li> Ambiance : solaire, festive</li>
+            <li> Coup de cœur : le matin dans les ruelles du centre</li>
+            <li> Conseil : attention aux pickpockets dans les zones très touristiques</li>
+          </ul>
+          <div class="post-footer">
+            <span class="rating">★ 4.5 / 5</span>
+            <a class="read-more" href="réservations.html">Voir des offres →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ARTICLE 5 -->
+      <article class="post-card">
+        <div class="post-media post-5" role="img" aria-label="Lisbonne"></div>
+        <div class="post-body">
+          <div class="post-top">
+            <span class="post-tag">Tendance</span>
+            <span class="post-meta">Lisbonne • 3 jours</span>
+          </div>
+          <h2>Lisbonne : douce, lumineuse, parfaite pour “déconnecter”</h2>
+          <p class="post-excerpt">
+            On marche beaucoup, oui, mais ça vaut chaque montée. Entre les miradouros, le tram, et les petites rues,
+            tu te sens bien. C’est une ville “facile”, idéale si tu veux un voyage chill mais stylé.
+          </p>
+          <ul class="post-bullets">
+            <li> Ambiance : calme et chaleureuse</li>
+            <li> Coup de cœur : vue au coucher du soleil</li>
+            <li> Conseil : chaussures confort + départ tôt</li>
+          </ul>
+          <div class="post-footer">
+            <span class="rating">★ 4.7 / 5</span>
+            <a class="read-more" href="réservations.html">Voir des offres →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ARTICLE 6 -->
+      <article class="post-card">
+        <div class="post-media post-6" role="img" aria-label="Istanbul"></div>
+        <div class="post-body">
+          <div class="post-top">
+            <span class="post-tag">Culture</span>
+            <span class="post-meta">Istanbul • 4 jours</span>
+          </div>
+          <h2>Istanbul : le voyage qui te fait dire “wow” toutes les 2 heures</h2>
+          <p class="post-excerpt">
+            Tu passes d’un palais à un marché, d’un ferry à une mosquée… et tu as l’impression de vivre 3 voyages en un.
+            La ville est immense, donc choisis un quartier bien placé : tu gagneras du temps et de l’énergie.
+          </p>
+          <ul class="post-bullets">
+            <li> Ambiance : intense, fascinante</li>
+            <li> Coup de cœur : traversée en ferry au coucher du soleil</li>
+            <li> Conseil : fais une vraie “pause” café pour souffler</li>
+          </ul>
+          <div class="post-footer">
+            <span class="rating">★ 4.8 / 5</span>
+            <a class="read-more" href="réservations.html">Voir des offres →</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- CTA FIN DE PAGE -->
+    <section class="blog-bottom-cta">
+      <div class="cta-box">
+        <h2>Envie d’encore plus d’inspiration ?</h2>
+        <p>Découvre nos sélections et trouve ton prochain coup de cœur.</p>
+        <div class="cta-actions">
+          <a class="btn-cta" href="inspiration.html">Voir les inspirations</a>
+          <a class="btn-cta ghost" href="offre.html">Voir les offres</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+ 
+	
+	
+	
+<footer class="site-footer">
+	<div class="footer-top">
+    <div class="footer-col">
+      <h3>VISTAGRAM</h3>
+      <p>Planifie ton voyage facilement : vols, hôtels, activités et packs.</p>
+      <div class="social">
+        <a href="#" >Instagram</a>
+        <a href="#" >TikTok</a>
+        <a href="#" >YouTube</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Explorer</h3>
+      <a href="#">Destinations</a>
+      <a href="offre.html">Offres</a>
+      <a href="inspiration.html">Inspirations</a>
+      <a href="blog.html">Blog</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Aide</h3>
+      <a href="contacts.html" class="color">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#" class="color">Conditions générales</a>
+      <a href="politiques.html" class="color">Politique de confidentialité</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>Reçois nos meilleures offres 1 fois par semaine.</p>
+      <form class="newsletter" action="#" method="post">
+        <input type="email" name="email" placeholder="Ton email" required>
+        <button type="submit">S’inscrire</button>
+      </form>
+      <small>En t’inscrivant, tu acceptes notre politique de confidentialité.</small>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    <div class="payments">
+      <span>Paiement sécurisé :</span>
+      <span class="badge">VISA</span>
+      <span class="badge">Mastercard</span>
+      <span class="badge">PayPal</span>
+    </div>
+    <div class="apps">
+      <span>Nos applis :</span>
+      <span class="badge">App Store</span>
+      <span class="badge">Google Play</span>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 VISTAGRAM — Tous droits réservés.</p>
+    <div class="legal-links">
+      <a href="#">Mentions légales</a>
+      <a href="politiques.html" class="color">Confidentialité</a>
+      <a href="#">Cookies</a>
+      <a href="#">Plan du site</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

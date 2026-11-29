@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage Photo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-inner">
+    <a href="Accueil.html" class="brand">
+      <img src="img/logo_2.png" alt="Vistagram" class="logo">
+    </a>
+
+    <nav class="main-nav">
+      <a href="Accueil.html" class="nav-link">Accueil</a>
+      <a href="destinations.html" class="nav-link">Destinations</a>
+      <a href="carte-continents.html" class="nav-link active">Explorer une ville</a>
+      <a href="réservations.html" class="nav-link">Réservation</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="inspiration.html" class="nav-link">Inspirations</a>
+      <a href="offre.html" class="nav-link">Offres</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search" action="#" method="get" role="search">
+        <input type="search" name="q" placeholder="Rechercher...">
+      </form>
+
+      <a href="favoris.html" class="icon-btn" aria-label="Favoris">
+        <img src="img/Favoris.png" alt="" class="icone">
+      </a>
+
+      <a href="espace_utilisateur.html" class="icon-btn">
+        <img src="img/icone_utilisateur_2.png" alt="" class="icone">
+      </a>
+    </div>
+  </div>
+</header>
+
+    <main>
+        <div class="content-top">
+            <h2>Carte Interactive</h2>
+            <p>Sélectionnez une zone pour explorer.</p>
+        </div>
+
+        <div class="carte-section">
+            <div class="carte-container">
+                <svg viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg">
+                    <a href="destinations.html#amerique-nord">
+                        <path class="continent amerique-nord" d="M 48,89 L 67,69 L 77,49 L 140,0 L 68,0 L 6,10 L 4,31 L 16,69 Z" />
+                    </a>
+                    <a href="destinations.html#amerique-sud">
+                        <path class="continent amerique-sud" d="M 48,88 L 61,74 L 119,99 L 95,160 L 66,159 Z" />
+                    </a>
+                    <a href="destinations.html#europe">
+                        <path class="continent europe" d="M 124,49 L 145,46 L 158,50 L 187,43 L 198,6 L 146,1 L 115,21 Z" />
+                    </a>
+                    <a href="destinations.html#afrique">
+                        <path class="continent afrique" d="M 121,53 L 140,47 L 169,51 L 186,77 L 196,80 L 188,137 L 156,136 L 138,97 L 118,86 Z" />
+                    </a>
+                    <a href="destinations.html#asie">
+                        <path class="continent asie" d="M 166,50 L 184,77 L 201,74 L 215,91 L 258,108 L 263,87 L 283,74 L 297,8 L 192,3 L 191,29 L 187,46 L 170,42 Z" />
+                    </a>
+                    <a href="destinations.html#oceanie">
+                        <path class="continent oceanie" d="M 257,107 L 263,85 L 314,89 L 316,137 L 294,151 L 249,132 L 248,114 Z" />
+                    </a>
+                    <a href="destinations.html#antarctique">
+                        <path class="continent antarctique" d="M 20,155 L 300,155 L 290,160 L 30,160 Z" />
+                    </a>
+                </svg>
+                
+                <div class="info-bulle">
+                    Survolez un continent !
+                </div>
+            </div>
+        </div>
+
+        <div class="content-bottom">
+            <div class="services">
+                <div class="carte-service">
+                    <h3>📸 Photos</h3>
+                </div>
+                <div class="carte-service">
+                    <h3>✈️ Vols</h3>
+                </div>
+                <div class="carte-service">
+                    <h3>🏨 Hôtels</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<footer class="site-footer">
+	<div class="footer-top">
+    <div class="footer-col">
+      <h3>VISTAGRAM</h3>
+      <p>Planifie ton voyage facilement : vols, hôtels, activités et packs.</p>
+      <div class="social">
+        <a href="#" >Instagram</a>
+        <a href="#" >TikTok</a>
+        <a href="#" >YouTube</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Explorer</h3>
+      <a href="#">Destinations</a>
+      <a href="offre.html">Offres</a>
+      <a href="inspiration.html">Inspirations</a>
+      <a href="blog.html">Blog</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Aide</h3>
+      <a href="contacts.html" class="color">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#" class="color">Conditions générales</a>
+      <a href="politiques.html" class="color">Politique de confidentialité</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>Reçois nos meilleures offres 1 fois par semaine.</p>
+      <form class="newsletter" action="#" method="post">
+        <input type="email" name="email" placeholder="Ton email" required>
+        <button type="submit">S’inscrire</button>
+      </form>
+      <small>En t’inscrivant, tu acceptes notre politique de confidentialité.</small>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    <div class="payments">
+      <span>Paiement sécurisé :</span>
+      <span class="badge">VISA</span>
+      <span class="badge">Mastercard</span>
+      <span class="badge">PayPal</span>
+    </div>
+    <div class="apps">
+      <span>Nos applis :</span>
+      <span class="badge">App Store</span>
+      <span class="badge">Google Play</span>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 VISTAGRAM — Tous droits réservés.</p>
+    <div class="legal-links">
+      <a href="#">Mentions légales</a>
+      <a href="politiques.html" class="color">Confidentialité</a>
+      <a href="#">Cookies</a>
+      <a href="#">Plan du site</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
